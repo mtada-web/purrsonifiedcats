@@ -1,0 +1,204 @@
+body {
+    font-family: 'Baloo 2', sans-serif;
+    background-color: #fff0f5; 
+    margin: 0;
+    color: #333;
+}
+
+
+
+.navbar {
+    background-color: #ffc0cb !important; 
+    border-bottom: 3px solid #ff85c1; 
+}
+
+.logo {
+    font-family: 'Chewy', cursive;
+    font-size: 2.5rem; 
+    color: #ff69b4 !important; 
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.navbar-light .navbar-nav .nav-link {
+    color: #333 !important;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.navbar-light .navbar-nav .nav-link:hover,
+.navbar-light .navbar-nav .nav-link.active {
+    color: #ff69b4 !important; 
+    font-weight: 700;
+}
+
+
+.about-hero-section {
+    background-image: url("Home wp.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 85vh; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #333; 
+}
+
+.about-hero-section h1 {
+    font-family: 'Chewy', cursive;
+    color: #ff69b4; 
+    font-size: 3rem;
+    margin-bottom: 2rem;
+    text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.7);
+}
+
+.about-card {
+    background-color: rgba(255, 255, 255, 0.9); 
+    border: none;
+    max-width: 700px;
+    margin: 0 auto;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+}
+
+.description {
+    font-family: 'Baloo 2', sans-serif;
+    font-size: 1.25rem; 
+    color: #333;
+}
+
+
+.image-with-button-section {
+    position: relative; 
+    width: 100%;
+    overflow: hidden; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    min-height: 300px; 
+}
+
+.image-with-button-section img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-top: 5px solid #ff85c1;
+    border-bottom: 5px solid #ff85c1;
+    filter: brightness(0.8); 
+    transition: filter 0.3s ease;
+}
+
+.image-with-button-section img:hover {
+    filter: brightness(1); 
+}
+
+
+.image-overlay-button {
+    position: absolute;
+    top: 50%; 
+    left: 50%; 
+    transform: translate(-50%, -50%); 
+    z-index: 10; 
+    white-space: nowrap; 
+
+  
+    background-color: transparent; 
+    border: 3px solid #ff69b4; 
+    color: #ffffff; 
+    font-family: 'Chewy', cursive;
+    text-transform: uppercase;
+    font-weight: 500;
+    padding: 0.75rem 1.5rem;
+    border-radius: 50px; 
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); 
+}
+
+.image-overlay-button:hover {
+    background-color: #ff69b4; 
+    border-color: #ff69b4; 
+    color: #ffffff; 
+    transform: translate(-50%, -50%) translateY(-3px); 
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+
+
+.footer {
+    background-color: #ffc0cb; 
+    font-family: 'Baloo 2', sans-serif;
+    font-size: 1.1rem; 
+    color: #333; 
+    padding: 2.5rem 0 1.5rem; 
+    margin-top: 3rem;
+    border-top: 5px solid #ff85c1; 
+    border-radius: 15px 15px 0 0;
+    box-shadow: 0 -5px 10px rgba(0, 0, 0, 0.05); 
+}
+
+
+.footer-heading-wrapper {
+    background-color: #ff69b4; 
+    display: inline-block;
+    padding: 0.5rem 1.5rem;
+    border-radius: 50px;
+    margin-bottom: 1rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+
+.footer-heading {
+    font-family: 'Chewy', cursive;
+    font-size: 1.8rem;
+    color: #ffffff; 
+    letter-spacing: 1px;
+}
+
+
+.footer a {
+    color: #333; 
+    text-decoration: none;
+    font-weight: 700;
+    transition: color 0.3s ease;
+}
+
+
+.footer a:hover {
+    text-decoration: underline;
+    color: #ff69b4;
+}
+
+.footer i {
+    color: #ff69b4; 
+    font-size: 1.2rem;
+    vertical-align: middle;
+}
+
+.btn-contact-footer {
+    background-color: #fcfcfc; 
+    border-color: #ff69b4;
+    color: #fff;
+    font-family: 'Chewy', cursive;
+    text-transform: uppercase;
+    font-weight: 500;
+    padding: 0.75rem 1.5rem;
+    border-radius: 50px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.btn-contact-footer:hover {
+    background-color: #ff85c1; 
+    border-color: #ff85c1;
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btn-contact-footer:focus {
+    outline: 0;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2) !important;
+}

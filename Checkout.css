@@ -1,0 +1,181 @@
+body {
+    background-color: #fff8e1;
+    font-family: 'Baloo 2', sans-serif;
+    color: #333;
+}
+
+.navbar {
+    background-color: #ffe0b2 !important;
+    border-bottom: 3px solid #ffcc80;
+}
+
+.logo {
+    font-family: 'Chewy', cursive;
+    font-size: 2.5rem;
+    color: #e57373 !important;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.navbar-light .navbar-nav .nav-link {
+    color: #333 !important;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.navbar-light .navbar-nav .nav-link:hover,
+.navbar-light .navbar-nav .nav-link.active {
+    color: #ff69b4 !important; 
+    font-weight: 700;
+}
+
+.card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+.card-img-top {
+    height: 250px;
+    width: 100%;
+    object-fit: cover;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+
+.card-body {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 1.5rem;
+}
+
+.card-title {
+    font-family: 'Chewy', cursive;
+    font-size: 1.75rem;
+    color: #d32f2f;
+    margin-bottom: 0.5rem;
+}
+
+.card-text {
+    font-family: 'Baloo 2', sans-serif;
+    font-size: 1.1rem;
+    color: #5d5d5d;
+    font-style: italic;
+    margin-bottom: 1rem;
+}
+
+.checkout-card {
+    background-color: #ffffff;
+    border: 1px solid #ffab91;
+    box-shadow: 0 6px 15px rgba(229, 115, 115, 0.3);
+}
+
+.form-control:focus {
+    border-color: #ff69b4;
+    box-shadow: 0 0 0 0.25rem rgba(255, 105, 180, 0.25);
+}
+
+.btn-primary {
+    background-color: #ff69b4;
+    border-color: #ff69b4;
+    font-family: 'Chewy', cursive;
+    text-transform: uppercase;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #f06292;
+    border-color: #f06292;
+}
+
+
+.footer {
+    background-color: #ffc0cb; 
+    font-family: 'Baloo 2', sans-serif;
+    font-size: 1.1rem; 
+    color: #333; 
+    padding: 2.5rem 0 1.5rem; 
+    margin-top: 3rem;
+    border-top: 5px solid #ff85c1; 
+    border-radius: 15px 15px 0 0;
+    box-shadow: 0 -5px 10px rgba(0, 0, 0, 0.05); 
+}
+
+
+.footer-heading-wrapper {
+    background-color: #ff69b4; 
+    display: inline-block;
+    padding: 0.5rem 1.5rem;
+    border-radius: 50px;
+    margin-bottom: 1rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+
+.footer-heading {
+    font-family: 'Chewy', cursive;
+    font-size: 1.8rem;
+    color: #ffffff; 
+    letter-spacing: 1px;
+}
+
+
+.footer a {
+    color: #333; 
+    text-decoration: none;
+    font-weight: 700;
+    transition: color 0.3s ease;
+}
+
+
+.footer a:hover {
+    text-decoration: underline;
+    color: #ff69b4;
+}
+
+.footer i {
+    color: #ff69b4; 
+    font-size: 1.2rem;
+    vertical-align: middle;
+}
+
+.btn-contact-footer {
+    background-color: #fcfcfc; 
+    border-color: #ff69b4;
+    color: #fff;
+    font-family: 'Chewy', cursive;
+    text-transform: uppercase;
+    font-weight: 500;
+    padding: 0.75rem 1.5rem;
+    border-radius: 50px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.btn-contact-footer:hover {
+    background-color: #ff85c1; 
+    border-color: #ff85c1;
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btn-contact-footer:focus {
+    outline: 0;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2) !important;
+}
